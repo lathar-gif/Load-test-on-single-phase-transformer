@@ -84,3 +84,43 @@ Zs = Vsc/Isc
 The Equivalent reactance referred to the secondary side is given by
 
 Xs = [Zs2 - Rs2]1/2
+
+# STEP 1: 
+Make the proper connection by clicking the node as instructed below. If the wire is wrongly connected, Click on the node number to detach the wire.
+<img width="572" height="383" alt="image" src="https://github.com/user-attachments/assets/97e11dd1-cbc4-4464-b626-c6a16ff695a2" />
+# STEP 2: 
+Click on "Check Connection" button for checking the connections.
+
+If connection is correct, an alert appears. Click ok.
+Now, go to step 4.
+If connection is wrong, an alert appears. Click ok.
+Now, go to step 3.
+
+# STEP 3: 
+Check the connection and either detach the incorrect wire connection or Click on "Reset" button and start from step 1.
+
+# STEP 4: 
+Switch on the MCB.
+
+# STEP 5: 
+Click on the Autotransformer knob.
+
+# STEP 6: 
+Click on "Add to Table" button to add the readings to the observation table.
+
+# STEP 7: 
+Click on "Short Circuit Test" button to perform the SC Test.
+
+# STEP 8: 
+Make the proper connection by clicking the node as instructed below. If the wire is wrongly connected, Click on the node number to detach the wire.
+
+<img width="566" height="386" alt="image" src="https://github.com/user-attachments/assets/9095d928-9437-49fb-b5a8-30b96e4e1898" />
+# STEP 9: 
+Repeat steps 2 to 6.
+
+# STEP 10: 
+Click on "Submit" button to get an equivalent circuit diagram of transformer.
+
+# STEP 11: 
+Click on "Print" button to print the webpage.
+# RESULT
