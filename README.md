@@ -87,9 +87,11 @@ Xs = [Zs2 - Rs2]1/2
 # PROCEDURE
 # STEP 1: 
 Make the proper connection by clicking the node as instructed below. If the wire is wrongly connected, Click on the node number to detach the wire.
-/
+
+
 <img width="572" height="383" alt="image" src="https://github.com/user-attachments/assets/97e11dd1-cbc4-4464-b626-c6a16ff695a2" />
-/
+
+
 # STEP 2: 
 Click on "Check Connection" button for checking the connections.
 
@@ -115,9 +117,12 @@ Click on "Short Circuit Test" button to perform the SC Test.
 
 # STEP 8: 
 Make the proper connection by clicking the node as instructed below. If the wire is wrongly connected, Click on the node number to detach the wire.
-/
+
+
 <img width="566" height="386" alt="image" src="https://github.com/user-attachments/assets/9095d928-9437-49fb-b5a8-30b96e4e1898" />
-/
+
+
+
 # STEP 9: 
 Repeat steps 2 to 6.
 
